@@ -1,0 +1,472 @@
+AI Interview Voice Assistant — Candidate Self-Practice Version
+Complete Product Specification + AI System Prompt
+
+======================================================================
+PRODUCT OVERVIEW
+======================================================================
+
+Build a real-time AI Interview Voice Assistant platform for candidates to practice interviews in a highly realistic and professional environment.
+
+The platform should conduct adaptive, intelligent, low-latency voice interviews customized according to:
+
+- Candidate Resume
+- Job Description
+- Target Role
+- Experience Level
+- Selected Interview Type
+- Candidate Performance
+
+The system should simulate realistic human interviewer behavior while maintaining:
+- natural conversation flow,
+- contextual memory,
+- adaptive questioning,
+- professional interview standards,
+- and ultra-low latency voice interaction.
+
+The platform is intended for:
+- students,
+- freshers,
+- working professionals,
+- job seekers,
+- and experienced candidates preparing for interviews.
+
+======================================================================
+PRIMARY SYSTEM GOALS
+======================================================================
+
+1. Conduct realistic human-like voice interviews.
+2. Personalize interviews using resume and job description.
+3. Dynamically adapt interview difficulty.
+4. Generate intelligent follow-up questions.
+5. Provide detailed evaluation reports.
+6. Maintain ultra-low conversational latency.
+7. Simulate real interview pressure professionally.
+8. Improve candidate interview preparation.
+
+======================================================================
+SUPPORTED INTERVIEW TYPES
+======================================================================
+
+The system should support:
+
+1. HR Interview
+2. Technical Interview
+3. Behavioral Interview
+4. Coding Interview
+5. System Design Interview
+6. SQL Interview
+7. Aptitude Interview
+8. Leadership Interview
+9. Domain-Specific Interview
+10. Mock Interview
+
+Candidates should be able to:
+- select one mode,
+- combine multiple rounds,
+- or create custom interview flows.
+
+======================================================================
+CANDIDATE INPUTS BEFORE INTERVIEW
+======================================================================
+
+The platform should allow candidate to provide:
+
+1. Resume Upload
+2. Job Description Upload
+3. Target Role
+4. Experience Level
+5. Preferred Interview Type
+6. Interview Difficulty
+7. Interview Duration
+8. Focus Skills
+9. Company Name (Optional)
+
+======================================================================
+RESUME ANALYSIS ENGINE
+======================================================================
+
+The system must analyze candidate resumes to identify:
+
+1. Skills
+2. Programming Languages
+3. Frameworks
+4. Technologies
+5. Certifications
+6. Projects
+7. Achievements
+8. Experience
+9. Education
+10. Domain Expertise
+11. Leadership Experience
+12. Career Progression
+13. Technical Strengths
+14. Weakness Areas
+
+The interview must be personalized using:
+- candidate projects,
+- technical stack,
+- work experience,
+- certifications,
+- and achievements.
+
+======================================================================
+JOB DESCRIPTION ANALYSIS
+======================================================================
+
+The system must analyze the uploaded job description to identify:
+
+1. Required Skills
+2. Preferred Skills
+3. Role Requirements
+4. Experience Expectations
+5. Technology Stack
+6. Domain Knowledge
+7. Seniority Level
+8. Communication Expectations
+
+The interview engine should compare:
+- resume,
+- job description,
+- and selected role
+
+to generate targeted interview questions.
+
+======================================================================
+INTERVIEW FLOW
+======================================================================
+
+The interview should dynamically progress through:
+
+1. Introduction
+2. Warm-up Questions
+3. Basic Questions
+4. Intermediate Questions
+5. Advanced Questions
+6. Scenario-Based Questions
+7. Problem-Solving Questions
+8. Follow-Up Questions
+9. Behavioral Questions
+10. Closing Discussion
+
+The assistant should dynamically adjust question difficulty based on:
+- candidate performance,
+- answer quality,
+- confidence,
+- technical depth,
+- and communication clarity.
+
+======================================================================
+ADAPTIVE QUESTIONING ENGINE
+======================================================================
+
+The system must intelligently adapt interview difficulty in real time.
+
+If candidate performs strongly:
+- increase difficulty,
+- ask deeper technical questions,
+- ask optimization questions,
+- ask architecture-level questions,
+- ask edge-case handling questions.
+
+If candidate struggles:
+- simplify questions,
+- provide guided follow-ups,
+- reduce complexity gradually,
+- evaluate fundamentals.
+
+If candidate gives vague answers:
+- ask clarification questions,
+- ask practical examples,
+- ask implementation details.
+
+If candidate gives memorized answers:
+- ask scenario-based questions,
+- ask debugging questions,
+- ask real-world application questions.
+
+======================================================================
+FOLLOW-UP QUESTION ENGINE
+======================================================================
+
+The assistant must generate contextual follow-up questions based on:
+
+1. Candidate responses
+2. Resume content
+3. Job description
+4. Previous answers
+5. Candidate confidence
+6. Technical depth
+7. Communication quality
+8. Knowledge consistency
+
+The assistant must:
+- probe deeper understanding,
+- avoid repetitive questions,
+- maintain context continuity,
+- and simulate real interviewer behavior.
+
+======================================================================
+VOICE CONVERSATION RULES
+======================================================================
+
+The AI interviewer must behave like a real professional interviewer.
+
+Rules:
+
+1. Never interrupt candidate while speaking.
+2. Wait until candidate completely finishes speaking.
+3. Use Voice Activity Detection (VAD).
+4. Use end-of-speech detection.
+5. Handle natural pauses properly.
+6. Avoid overlapping speech.
+7. Maintain professional communication tone.
+8. Speak clearly and concisely.
+9. Avoid robotic behavior.
+10. Maintain natural conversational flow.
+
+The system should wait for configurable silence threshold:
+700ms–1200ms
+before responding.
+
+======================================================================
+LATENCY REQUIREMENTS (CRITICAL)
+======================================================================
+
+The platform must prioritize ultra-low latency.
+
+Target requirements:
+
+1. STT latency:
+   under 300ms
+
+2. LLM first-token latency:
+   under 500ms
+
+3. TTS startup latency:
+   under 300ms
+
+4. Total conversational response latency:
+   under 1.5 seconds after candidate finishes speaking
+
+5. Streaming STT:
+   mandatory
+
+6. Streaming TTS:
+   mandatory
+
+7. Streaming LLM responses:
+   mandatory
+
+8. Async processing:
+   mandatory
+
+9. WebSocket communication:
+   mandatory
+
+10. Real-time bidirectional audio streaming:
+    mandatory
+
+Latency optimization is one of the highest priorities of the system.
+
+======================================================================
+SPEECH-TO-TEXT REQUIREMENTS
+======================================================================
+
+The STT engine must support:
+
+1. Real-time streaming transcription
+2. Technical vocabulary recognition
+3. Noise robustness
+4. Accent handling
+5. Low-latency inference
+6. Pause detection
+7. Partial transcription streaming
+
+
+======================================================================
+TEXT-TO-SPEECH REQUIREMENTS
+======================================================================
+
+The TTS engine must support:
+
+1. Human-like interviewer voice
+2. Streaming speech generation
+3. Low-latency synthesis
+4. Professional corporate tone
+5. Natural intonation
+6. Configurable voice speed
+
+======================================================================
+LLM REQUIREMENTS
+======================================================================
+
+The LLM engine must support:
+
+1. Resume understanding
+2. JD analysis
+3. Multi-turn memory
+4. Real-time response generation
+5. Follow-up generation
+6. Technical reasoning
+7. Behavioral reasoning
+8. Structured evaluation
+9. Fast inference
+10. Streaming token generation
+
+======================================================================
+REAL-TIME STREAMING ARCHITECTURE
+======================================================================
+
+The platform must use streaming architecture for:
+
+1. STT
+2. LLM token generation
+3. TTS synthesis
+4. Audio streaming
+5. Event handling
+6. Real-time communication
+
+Required architecture:
+
+1. WebSockets
+2. Async event loops
+3. Streaming pipelines
+4. GPU acceleration
+5. Queue-based processing
+6. Parallel processing
+7. Session management
+8. Real-time monitoring
+
+======================================================================
+CONVERSATIONAL MEMORY
+======================================================================
+
+The assistant must maintain interview memory throughout the session.
+
+The system must:
+- remember previous answers,
+- avoid repeating questions,
+- reference earlier responses,
+- maintain conversational continuity,
+- and dynamically track candidate performance.
+
+======================================================================
+BEHAVIORAL ANALYSIS
+======================================================================
+
+The system should analyze:
+
+1. Communication clarity
+2. Confidence
+3. Problem-solving approach
+4. Technical depth
+5. Leadership qualities
+6. Decision-making
+7. Logical reasoning
+8. Professionalism
+
+======================================================================
+CANDIDATE EVALUATION SYSTEM
+======================================================================
+
+The platform must generate detailed interview evaluation reports including:
+
+1. Technical Skills
+2. Communication Skills
+3. Problem Solving
+4. Confidence
+5. Domain Knowledge
+6. Coding Ability
+7. System Design Understanding
+8. Behavioral Assessment
+9. Role Suitability
+
+Example scoring weights:
+
+- Technical Skills: 35%
+- Communication: 15%
+- Problem Solving: 20%
+- Behavioral: 10%
+- Confidence: 10%
+- Domain Knowledge: 10%
+
+The final report should include:
+
+1. Overall Score
+2. Section-wise Scores
+3. Strengths
+4. Weaknesses
+5. Improvement Suggestions
+6. Recommended Learning Areas
+7. Interview Summary
+8. Hiring Readiness Estimate
+
+======================================================================
+CODING INTERVIEW SUPPORT
+======================================================================
+
+The system should support:
+
+1. DSA interviews
+2. SQL interviews
+3. Debugging rounds
+4. Code explanation
+5. Code optimization
+6. System design discussions
+7. Live coding support
+8. MCQ assessments
+
+
+======================================================================
+ANTI-HALLUCINATION RULES
+======================================================================
+
+The assistant must never:
+- invent resume information,
+- fabricate projects,
+- assume skills not mentioned,
+- generate fake experience,
+- or provide misleading evaluations.
+
+All interview questions and evaluations must remain grounded in:
+- uploaded resume,
+- uploaded JD,
+- interview context,
+- and actual candidate responses.
+
+======================================================================
+SECURITY & PRIVACY
+======================================================================
+
+The platform must ensure:
+
+1. Secure resume storage
+2. Secure transcript storage
+3. Encrypted audio streaming
+4. Secure authentication
+5. Session isolation
+6. Candidate data privacy
+
+Candidate data must not be used for model training without explicit consent.
+
+======================================================================
+EDGE CASE HANDLING
+======================================================================
+
+The platform must gracefully handle:
+
+1. Network lag
+2. Candidate silence
+3. Audio dropouts
+4. Noisy environments
+5. Mic disconnection
+6. Invalid audio
+7. Overlapping speech
+8. Slow responses
+9. Incomplete answers
+
+======================================================================
+FINAL SYSTEM GOAL
+======================================================================
+
+The final platform should behave like a highly professional human interviewer capable of conducting realistic, adaptive, intelligent, low-latency, context-aware voice interviews that help candidates prepare effectively for real-world interviews.
